@@ -1,0 +1,5 @@
+﻿  Randomiiiiii.cpp
+C:\Users\xarko\source\repos\Randomiiiiii\Randomiiiiii\Randomiiiiii.cpp(5,10): warning C4067: непредвиденные лексемы за директивой препроцессора, требуется newline
+C:\Users\xarko\source\repos\Randomiiiiii\Randomiiiiii\Randomiiiiii.cpp(6,10): warning C4067: непредвиденные лексемы за директивой препроцессора, требуется newline
+C:\Users\xarko\source\repos\Randomiiiiii\Randomiiiiii\Randomiiiiii.cpp(14,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Randomiiiiii.vcxproj -> C:\Users\xarko\source\repos\Randomiiiiii\x64\Debug\Randomiiiiii.exe
